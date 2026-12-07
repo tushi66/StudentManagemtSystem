@@ -3,11 +3,11 @@ import { Routes, Route } from "react-router-dom";
 
 import Headers from "./Component/Header";
 
-import Studentdata from "./pages/Studentdata";
-import AddStudentData from "./pages/AddStudentData";
-import UserProfile from "./pages/UserProfile";
-import Signin from "./pages/Signin";
-import Register from "./pages/Register";
+import Studentdata from "./pages/Studentdata.jsx";
+import AddStudentData from "./pages/AddStudentData.jsx";
+import UserProfile from "./pages/UserProfile.jsx";
+import Signin from "./pages/Signin.jsx";
+import Register from "./pages/Register.jsx";
 
 const App = () => {
     return (
