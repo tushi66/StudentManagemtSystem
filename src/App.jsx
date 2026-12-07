@@ -1,7 +1,7 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 
-import Headers from "./Component/Header";
+import Headers from "./Component/Header.jsx";
 
 import Studentdata from "./pages/Studentdata.jsx";
 import AddStudentData from "./pages/AddStudentData.jsx";
