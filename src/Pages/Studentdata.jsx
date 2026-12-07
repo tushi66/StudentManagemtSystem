@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
-import "./Studentdata.css";
+import "./studentdata.css";
 import picture from "../assets/p1.png"
 const Studentdata = () => {
 

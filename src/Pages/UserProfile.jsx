@@ -1,5 +1,5 @@
 import React from "react";
-import "./UserProfile.css";
+import "./userProfile.css";
 
 const UserProfile = () => {
     return (
